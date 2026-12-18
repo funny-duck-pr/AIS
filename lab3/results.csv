@@ -1,0 +1,8 @@
+section,model,params,config,metric_name,metric_value
+mini-GPT,minigpt_v1,2856000,"{'embed_dim': 128, 'n_heads': 4, 'n_layers': 4, 'context_len': 64, 'max_iters': 3000}",val_loss,5.4408
+mini-GPT,minigpt_v2,5770688,"{'embed_dim': 192, 'n_heads': 6, 'n_layers': 6, 'context_len': 128, 'max_iters': 3000}",val_loss,4.9033
+sec5_compare,tabularisai/multilingual-sentiment-analysis,135328517,"threshold=0.5,latency_s=0.097",f1,0.8182
+sec5_compare,lxyuan/distilbert-base-multilingual-cased-sentiments-student,135326979,"threshold=0.5,latency_s=0.109",f1,0.4211
+sec5_exp,tabularisai/multilingual-sentiment-analysis,135328517,"threshold=0.5,acc=0.7778,latency_s=0.097",f1,0.8182
+sec5_exp,tabularisai/multilingual-sentiment-analysis,135328517,"threshold=0.65,acc=0.5556,latency_s=0.096",f1,0.6364
+sec5_exp,tabularisai/multilingual-sentiment-analysis,135328517,"threshold=0.8,acc=0.2778,latency_s=0.107",f1,0.4348
