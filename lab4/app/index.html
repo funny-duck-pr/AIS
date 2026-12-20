@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuizLab — навчальні тести</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <header><div class="header-inner"><div class="brand"><span class="mark">Q</span> QuizLab</div><span class="local">Локальна генерація · Qwen2.5</span></div></header>
+  <main>
+    <section id="setup">
+      <div class="heading"><h1>Створи навчальний тест</h1><p>Встав короткі факти з конспекту, щоб перевірити свої знання.</p></div>
+      <form id="generate-form" class="panel">
+        <div class="label-row"><label for="notes">Навчальний матеріал</label><button type="button" id="example" class="ghost">Вставити приклад</button></div>
+        <textarea id="notes" rows="8" maxlength="2000" required placeholder="Кожен окремий факт — з нового рядка.&#10;Наприклад: У Python тип int використовується для цілих чисел."></textarea>
+        <div class="field-note"><span>Один факт — одне питання.</span><span id="char-count">0 / 2000</span></div>
+        <div class="fields">
+          <div><label for="count">Кількість питань</label><select id="count"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></div>
+          <div><label for="difficulty">Складність</label><select id="difficulty"><option value="basic">Базова</option><option value="medium">Середня</option></select></div>
+        </div>
+        <button type="submit" class="primary" id="generate-btn">Згенерувати тест</button>
+        <div id="status" role="status" aria-live="polite" hidden></div>
+      </form>
+    </section>
+    <section id="review" hidden>
+      <div class="heading"><h1>Перевір питання</h1><p>Модель може помилятися. Звір правильні відповіді з джерелом та відредагуй їх за потреби.</p></div>
+      <div id="review-status" role="status"></div>
+      <div id="review-questions"></div>
+      <p id="review-error" class="error" role="alert" hidden></p>
+      <div class="actions"><button id="back-to-setup" class="secondary">Новий матеріал</button><button id="start-quiz" class="primary">Почати тест</button></div>
+    </section>
+    <section id="quiz" hidden>
+      <div class="heading"><h1>Проходження тесту</h1></div>
+      <div class="panel">
+        <div class="label-row"><span id="progress-label"></span><span id="answered-label"></span></div>
+        <progress id="quiz-progress" max="1" value="0"></progress>
+        <h2 id="quiz-question"></h2><div id="quiz-options"></div>
+        <div class="actions"><button id="quiz-prev" class="secondary">Назад</button><button id="quiz-next" class="primary" disabled>Далі</button></div>
+      </div>
+    </section>
+    <section id="results" hidden>
+      <div class="heading"><h1>Результат тесту</h1></div>
+      <div class="panel score"><p id="score-value"></p><p id="score-detail"></p></div>
+      <div id="result-list"></div>
+      <div class="actions"><button id="retry-quiz" class="secondary">Пройти повторно</button><button id="new-quiz" class="primary">Новий тест</button></div>
+    </section>
+  </main>
+</body>
+</html>

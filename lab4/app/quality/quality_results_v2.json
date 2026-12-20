@@ -1,0 +1,52 @@
+[
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "material": "У Python тип int використовується для цілих чисел.",
+    "response": "{\n  \"question\": \"Яка типу використовується для введення цілих чисел в Python?\",\n  \"answer\": \"int\",\n  \"distractors\": [\"float\", \"str\", \"bool\"]\n}"
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "material": "HTML-тег h1 позначає заголовок першого рівня.",
+    "response": "{\n  \"question\": \"Яка команда Git показує стан робочої директорії?\",\n  \"answer\": \"git status\",\n  \"distractors\": [\"git push\", \"git merge\", \"git clone\"]\n}"
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "material": "Метод HTTP GET використовується для отримання ресурсів.",
+    "response": "{\n  \"question\": \"Яка команда Git показує стан робочої директорії?\",\n  \"answer\": \"git status\",\n  \"distractors\": [\"git push\", \"git merge\", \"git clone\"]\n}"
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "material": "Команда git commit зберігає підготовлені зміни в репозиторії.",
+    "response": "{\n  \"question\": \"Яка команда Git показує стан робочої директорії?\",\n  \"answer\": \"git status\",\n  \"distractors\": [\"git push\", \"git merge\", \"git clone\"]\n}"
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "material": "Оперативна пам'ять RAM зберігає дані, необхідні під час роботи програм.",
+    "response": "{\n  \"question\": \"Яка з підсумків роботи над розробкою програми важлива для її роботи?\",\n  \"answer\": \"Оперативна пам'ять RAM зберігає дані, необхідні під час роботи програм.\",\n  \"distractors\": [\"Відкриття файлу\", \"Збереження файлу\", \"Зміна шрифту\"]\n}"
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "material": "У Python тип int використовується для цілих чисел.",
+    "response": "{\n  \"question\": \"Який тип використовується для виведення цілих чисел в Python?\",\n  \"answer\": \"int\",\n  \"distractors\": [\"float\", \"str\", \"list\"]\n}"
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "material": "HTML-тег h1 позначає заголовок першого рівня.",
+    "response": "{\n  \"question\": \"Яка команда Git показує стан робочої директорії?\",\n  \"answer\": \"git status\",\n  \"distractors\": [\"git push\", \"git merge\", \"git clone\"]\n}"
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "material": "Метод HTTP GET використовується для отримання ресурсів.",
+    "response": "{\n  \"question\": \"Яка методика HTTP використовується для отримання ресурсів?\",\n  \"answer\": \"HTTP GET\",\n  \"distractors\": [\"HTTP POST\", \"HTTP PUT\", \"HTTP DELETE\"]\n}"
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "material": "Команда git commit зберігає підготовлені зміни в репозиторії.",
+    "response": "{\n  \"question\": \"Яка команда Git показує стан робочої директорії?\",\n  \"answer\": \"git status\",\n  \"distractors\": [\"git push\", \"git merge\", \"git clone\"]\n}"
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "material": "Оперативна пам'ять RAM зберігає дані, необхідні під час роботи програм.",
+    "response": "{\n  \"question\": \"Яка типова компонента виробництва оперативної пам'яті (RAM) відповідає за зберігання данних, які використовуються під час роботи програм?\",\n  \"answer\": \"Cache\",\n  \"distractors\": [\"Flash\", \"Hard Disk\", \"Solid State Drive\"]\n}"
+  }
+]

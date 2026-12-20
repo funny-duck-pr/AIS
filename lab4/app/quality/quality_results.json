@@ -1,0 +1,142 @@
+[
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "test": 1,
+    "prompt": "Створи 2 тестові питання про типи даних у Python.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Який тип даних має відповідь 'True'?\",\n      \"options\": [\"bool\", \"int\", \"float\", \"str\"],\n      \"correctIndex\": 0\n    },\n    {\n      \"question\": \"Який тип даних має відповідь '123'?\",\n      \"options\": [\"bool\", \"int\", \"float\", \"str\"],\n      \"correctIndex\": 1\n    }\n  ]\n}",
+    "time_seconds": 18.79
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "test": 2,
+    "prompt": "Створи 2 тестові питання про основи HTML.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Як змінювати текст на сторінці?\",\n      \"options\": [\"<p>Текст</p>\", \"<h1>Текст</h1>\", \"<span>Текст</span>\", \"<div>Текст</div>\"],\n      \"correctIndex\": 0\n    },\n    {\n      \"question\": \"Як змінювати кольор тексту?\",\n      \"options\": [\"<p style='color: red;'>Текст</p>\", \"<h1 style='color: red;'>Текст</h1>\", \"<span style='color: red;'>Текст</span>\", \"<div style='color: red;'>Текст</div>\"],\n      \"correctIndex\": 0\n    }\n  ]\n}",
+    "time_seconds": 15.45
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "test": 3,
+    "prompt": "Створи 2 тестові питання про CSS-селектори.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Який селектор використовується для вибору всіх елементів, які мають клас 'main'?\",\n      \"options\": [\"main\", \"body\", \"p\", \"a\"],\n      \"correctIndex\": 0\n    },\n    {\n      \"question\": \"Який селектор використовується для вибору всіх елементів, які мають клас 'main' або зміст 'content'?\",\n      \"options\": [\"main\", \"body\", \"p\", \"a\"],\n      \"correctIndex\": 1\n    }\n  ]\n}",
+    "time_seconds": 13.89
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "test": 4,
+    "prompt": "Створи 2 тестові питання про масиви в JavaScript.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Якщо ви маєте масив `let numbers = [1, 2, 3, 4, 5];`, якщо ви хочете отримати масив, де кожен елемент є відомим елементом, але відповідно до порядку, якій він є у `numbers`?\",\n      \"options\": [\"`let sortedNumbers = numbers.sort();`\", \"`let sortedNumbers = numbers.slice();`\", \"`let sortedNumbers = numbers.map();`\", \"`let sortedNumbers = numbers.filter();`\"],\n      \"correctIndex\": 1\n    },\n    {\n      \"question\": \"Якщо ви маєте масив `let numbers = [1, 2, 3, 4, 5];`, якщо ви хочете отримати масив, де кожен елемент є відомим елементом, але відповідно до порядку, якого він є у `numbers`?\",\n      \"options\": [\"`let sortedNumbers = numbers.sort();`\", \"`let sortedNumbers = numbers.slice();`\", \"`let sortedNumbers = numbers.map();`\", \"`let sortedNumbers = numbers.filter();`\"],\n      \"correctIndex\": 1\n    }\n  ]\n}",
+    "time_seconds": 26.6
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "test": 5,
+    "prompt": "Створи 2 тестові питання про SQL-запити SELECT.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"В якому випадку використовується SELECT DISTINCT?\",\n      \"options\": [\n        \"При виведенні всіх записів таблиці\",\n        \"При виведенні однакових рядків у таблиці\",\n        \"При виведенні унікальних значень у колонці\",\n        \"При виведенні всіх записів у таблиці\"\n      ],\n      \"correctIndex\": 2\n    },\n    {\n      \"question\": \"Як вибачте, я не знаю, як використовувати SELECT COUNT(*) з таблиці 'users'. Помірьте, як вибачте, я не знаю, як використовувати SELECT COUNT(*) з таблиці 'users'. Помірьте, як вибачте, я не знаю, як використовувати SELECT COUNT(*) з таблиці 'users'. Помірьте, як вибачте, я не знаю, як використовувати SELECT COUNT(*) з таблиці 'users'. Помірьте, як вибачте, я не знаю, як використовувати SELECT COUNT(*) з таблиці 'users'. Помірьте, як вибачте, я не знаю, як використовувати SELECT COUNT(*) з таблиці 'users'. Помірьте, як вибачте, я не знаю, як використовувати SELECT COUNT(*) з таблиці 'users'. Помірьте, як вибачте, я не знаю, як використовувати SELECT COUNT(*) з таблиці 'users'. Помірьте, як вибачте, я не знаю, як використовувати SELECT COUNT(*) з таблиці 'users'. Помірьте, як вибачте, я не знаю, як використовувати SELECT COUNT(*) з таблиці 'users'. Помірьте, як вибачте, я не знаю, як використовувати SELECT COUNT(*) з таблиці 'users'. Помірьте, як вибачте, я не знаю, як використовувати SELECT COUNT(*) з таблиці 'users'. Помірьте, як вибачте, я не знаю, як використов",
+    "time_seconds": 51.69
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "test": 6,
+    "prompt": "Створи 2 тестові питання про методи HTTP.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Яка методика HTTP використовує HTTP HEAD для отримання інформації про HTTP-запит?\",\n      \"options\": [\"GET\", \"HEAD\", \"POST\", \"PUT\"],\n      \"correctIndex\": 1\n    },\n    {\n      \"question\": \"Яка методика HTTP використовує HTTP OPTIONS для отримання інформації про доступ до HTTP-запит?\",\n      \"options\": [\"GET\", \"HEAD\", \"POST\", \"PUT\"],\n      \"correctIndex\": 2\n    }\n  ]\n}",
+    "time_seconds": 12.75
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "test": 7,
+    "prompt": "Створи 2 тестові питання про систему контролю версій Git.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Як називається базовий файл, який використовується для відображення інформації про систему?\",\n      \"options\": [\"README.md\", \"CONTRIBUTING.md\", \"LICENSE.md\", \"CHANGELOG.md\"],\n      \"correctIndex\": 0\n    },\n    {\n      \"question\": \"Як називається функціонал, який дозволяє користувачам відкрити ізберіганий коміт?\",\n      \"options\": [\"Pull Request\", \"Merge Request\", \"Commit\", \"Branch\"],\n      \"correctIndex\": 2\n    }\n  ]\n}",
+    "time_seconds": 14.72
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "test": 8,
+    "prompt": "Створи 2 тестові питання про оперативну пам'ять комп'ютера.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Яка найбільша частка оперативної пам'яті комп'ютера?\",\n      \"options\": [\"Мемoria\", \"Cache\", \"RAM\", \"VRAM\"],\n      \"correctIndex\": 2\n    },\n    {\n      \"question\": \"Яка частка оперативної пам'яті використовується для зберігання найбільш часто використованих даних?\",\n      \"options\": [\"Cache\", \"RAM\", \"VRAM\", \"Мемoria\"],\n      \"correctIndex\": 1\n    }\n  ]\n}",
+    "time_seconds": 12.95
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "test": 9,
+    "prompt": "Створи 3 тестові питання про двійкову систему числення.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Яка двійкова відповідь на питання '101'?\",\n      \"options\": [\"1\", \"2\", \"4\", \"8\"],\n      \"correctIndex\": 0\n    },\n    {\n      \"question\": \"Яка двійкова відповідь на питання '1101'?\",\n      \"options\": [\"5\", \"6\", \"7\", \"8\"],\n      \"correctIndex\": 1\n    },\n    {\n      \"question\": \"Яка двійкова відповідь на питання '1001'?\",\n      \"options\": [\"1\", \"2\", \"4\", \"8\"],\n      \"correctIndex\": 2\n    }\n  ]\n}",
+    "time_seconds": 15.33
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q8_0",
+    "test": 10,
+    "prompt": "Створи 3 тестові питання за конспектом: TCP забезпечує надійну передачу даних. UDP не гарантує доставку пакетів. HTTP використовується для обміну даними у вебі.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"TCP забезпечує надійну передачу даних.\",\n      \"options\": [\"Варіант 1\", \"Варіант 2\", \"Варіант 3\", \"Варіант 4\"],\n      \"correctIndex\": 0\n    },\n    {\n      \"question\": \"UDP не гарантує доставку пакетів.\",\n      \"options\": [\"Варіант 1\", \"Варіант 2\", \"Варіант 3\", \"Варіант 4\"],\n      \"correctIndex\": 1\n    },\n    {\n      \"question\": \"HTTP використовується для обміну даними у вебі.\",\n      \"options\": [\"Варіант 1\", \"Варіант 2\", \"Варіант 3\", \"Варіант 4\"],\n      \"correctIndex\": 2\n    }\n  ]\n}",
+    "time_seconds": 20.54
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "test": 1,
+    "prompt": "Створи 2 тестові питання про типи даних у Python.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Який тип даних має вираз 5 + 3?\",\n      \"options\": [\"int\", \"float\", \"str\", \"bool\"],\n      \"correctIndex\": 1\n    },\n    {\n      \"question\": \"Який тип даних має вираз 'Hello, World!'?\",\n      \"options\": [\"int\", \"float\", \"str\", \"bool\"],\n      \"correctIndex\": 3\n    }\n  ]\n}",
+    "time_seconds": 9.67
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "test": 2,
+    "prompt": "Створи 2 тестові питання про основи HTML.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Яке з наведених кодів є коректним HTML-кодом?\",\n      \"options\": [\n        \"<html><body><h1>Привіт, світ!</h1></body></html>\",\n        \"<html><body><h1>Привіт, світ!</h1></body></html>\",\n        \"<html><body><h1>Привіт, світ!</h1></body></html>\",\n        \"<html><body><h1>Привіт, світ!</h1></body></html>\"\n      ],\n      \"correctIndex\": 0\n    },\n    {\n      \"question\": \"Яке з наведених кодів є коректним HTML-кодом?\",\n      \"options\": [\n        \"<p>Привіт, світ!</p>\",\n        \"<p>Привіт, світ!</p>\",\n        \"<p>Привіт, світ!</p>\",\n        \"<p>Привіт, світ!</p>\"\n      ],\n      \"correctIndex\": 0\n    }\n  ]\n}",
+    "time_seconds": 15.31
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "test": 3,
+    "prompt": "Створи 2 тестові питання про CSS-селектори.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Який CSS-селектор використовується для отримання всіх елементів, які мають клас 'active'?\",\n      \"options\": [\"#active\", \".active\", \"active\", \"active\"],\n      \"correctIndex\": 1\n    },\n    {\n      \"question\": \"Який CSS-селектор використовується для отримання елементів, які мають клас 'highlight' та залежать від того, чи відмінність відповідного елемента з класом 'highlighted'?\",\n      \"options\": [\"#highlighted\", \".highlight\", \"highlighted\", \"highlight\"],\n      \"correctIndex\": 2\n    }\n  ]\n}",
+    "time_seconds": 10.84
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "test": 4,
+    "prompt": "Створи 2 тестові питання про масиви в JavaScript.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Який тип масиву визначається також як `Array`?\",\n      \"options\": [\"1. `Array`\", \"2. `Object`\", \"3. `String`\", \"4. `Number`\"],\n      \"correctIndex\": 1\n    },\n    {\n      \"question\": \"Який метод визначає, чи є масив пустим?\",\n      \"options\": [\"1. `Array.isArray()`\", \"2. `Array.length`\", \"3. `Array.empty()`\", \"4. `Array.empty()`\"],\n      \"correctIndex\": 0\n    }\n  ]\n}",
+    "time_seconds": 8.36
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "test": 5,
+    "prompt": "Створи 2 тестові питання про SQL-запити SELECT.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Визначте, якщо ви хочете отримати всі записи з таблиці 'employees' у якості 'employee_id', 'first_name' та 'last_name', якщо використовувати SELECT-запит?\",\n      \"options\": [\"SELECT * FROM employees\", \"SELECT employee_id, first_name, last_name FROM employees\", \"SELECT employee_id, first_name, last_name FROM employees WHERE employee_id = 1\", \"SELECT first_name, last_name FROM employees WHERE employee_id = 1\"],\n      \"correctIndex\": 1\n    },\n    {\n      \"question\": \"Якщо ви хочете отримати всі записи з таблиці 'orders' у якості 'order_id', 'customer_name', 'total_price', якщо використовувати SELECT-запит?\",\n      \"options\": [\"SELECT * FROM orders\", \"SELECT order_id, customer_name, total_price FROM orders\", \"SELECT order_id, customer_name, total_price FROM orders WHERE order_id = 1\", \"SELECT customer_name, total_price FROM orders WHERE order_id = 1\"],\n      \"correctIndex\": 2\n    }\n  ]\n}",
+    "time_seconds": 15.49
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "test": 6,
+    "prompt": "Створи 2 тестові питання про методи HTTP.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Яке метод HTTP використовується для відправки або отримання даних?\",\n      \"options\": [\"GET\", \"POST\", \"PUT\", \"DELETE\"],\n      \"correctIndex\": 1\n    },\n    {\n      \"question\": \"Яке метод HTTP використовується для обміну даними між двома серверами?\",\n      \"options\": [\"GET\", \"POST\", \"PUT\", \"CONNECT\"],\n      \"correctIndex\": 2\n    }\n  ]\n}",
+    "time_seconds": 7.46
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "test": 7,
+    "prompt": "Створи 2 тестові питання про систему контролю версій Git.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Яке з наведених вище команд виконує розкомінку файлу?\",\n      \"options\": [\"git add\", \"git commit\", \"git push\", \"git checkout\"],\n      \"correctIndex\": 2\n    },\n    {\n      \"question\": \"Яке з наведених вище команд виконує видалення файлу?\",\n      \"options\": [\"git add\", \"git commit\", \"git push\", \"git checkout\"],\n      \"correctIndex\": 3\n    }\n  ]\n}",
+    "time_seconds": 7.45
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "test": 8,
+    "prompt": "Створи 2 тестові питання про оперативну пам'ять комп'ютера.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Яка найбільша частка оперативної пам'яті, яку використовує комп'ютер?\",\n      \"options\": [\"Мемoria\", \"Cache\", \"RAM\", \"ROM\"],\n      \"correctIndex\": 2\n    },\n    {\n      \"question\": \"Яка з наведених варіантів не є типом оперативної пам'яті?\",\n      \"options\": [\"Мемoria\", \"Cache\", \"RAM\", \"Disk\"],\n      \"correctIndex\": 3\n    }\n  ]\n}",
+    "time_seconds": 8.03
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "test": 9,
+    "prompt": "Створи 3 тестові питання про двійкову систему числення.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"Яка цифра в двійковій системі числення відповідає числу 10?\",\n      \"options\": [\"1\", \"2\", \"3\", \"4\"],\n      \"correctIndex\": 0\n    },\n    {\n      \"question\": \"Яка цифра в двійковій системі числення відповідає числу 11?\",\n      \"options\": [\"1\", \"2\", \"3\", \"4\"],\n      \"correctIndex\": 1\n    },\n    {\n      \"question\": \"Яка цифра в двійковій системі числення відповідає числу 100?\",\n      \"options\": [\"1\", \"2\", \"3\", \"4\"],\n      \"correctIndex\": 2\n    }\n  ]\n}",
+    "time_seconds": 10.97
+  },
+  {
+    "model": "qwen2.5:1.5b-instruct-q4_K_M",
+    "test": 10,
+    "prompt": "Створи 3 тестові питання за конспектом: TCP забезпечує надійну передачу даних. UDP не гарантує доставку пакетів. HTTP використовується для обміну даними у вебі.",
+    "response": "{\n  \"questions\": [\n    {\n      \"question\": \"TCP забезпечує надійну передачу даних.\",\n      \"options\": [\"Варіант 1\", \"Варіант 2\", \"Варіант 3\", \"Варіант 4\"],\n      \"correctIndex\": 0\n    },\n    {\n      \"question\": \"UDP не гарантує доставку пакетів.\",\n      \"options\": [\"Варіант 1\", \"Варіант 2\", \"Варіант 3\", \"Варіант 4\"],\n      \"correctIndex\": 1\n    },\n    {\n      \"question\": \"HTTP використовується для обміну даними у вебі.\",\n      \"options\": [\"Варіант 1\", \"Варіант 2\", \"Варіант 3\", \"Варіант 4\"],\n      \"correctIndex\": 2\n    }\n  ]\n}",
+    "time_seconds": 12.75
+  }
+]
